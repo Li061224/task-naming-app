@@ -1,0 +1,11 @@
+{
+  "name": "task-naming-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "任务管理与AI起名助手：一页记任务、一页让AI起名字（低代码开发实践结项作品）",
+  "scripts": {
+    "dev": "npx vercel dev",
+    "deploy": "npx vercel --prod"
+  },
+  "license": "MIT"
+}
